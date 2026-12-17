@@ -123,10 +123,10 @@ The `AI-Disclosure` field value MUST conform to the syntax for Dictionary struct
 ## Example
 
 ~~~
-AI-Disclosure: mode=ai-originated;
-               model="gpt-4";
-               provider="OpenAI";
-               reviewed-by="editorial-team";
+AI-Disclosure: mode=ai-originated,
+               model="gpt-4",
+               provider="OpenAI",
+               reviewed-by="editorial-team",
                date=@1745286896
 ~~~
 
