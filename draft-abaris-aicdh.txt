@@ -4,8 +4,8 @@
 
 Independent Submission                                         D. Abaris
 Internet-Draft                                    Individual Contributor
-Intended status: Informational                           30 January 2026
-Expires: 3 August 2026
+Intended status: Informational                          17 December 2026
+Expires: 20 June 2027
 
 
                       AI Content Disclosure Header
@@ -36,7 +36,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 3 August 2026.
+   This Internet-Draft will expire on 20 June 2027.
 
 Copyright Notice
 
@@ -158,10 +158,10 @@ Table of Contents
 
 5.1.  Example
 
-   AI-Disclosure: mode=ai-originated;
-                  model="gpt-4";
-                  provider="OpenAI";
-                  reviewed-by="editorial-team";
+   AI-Disclosure: mode=ai-originated,
+                  model="gpt-4",
+                  provider="OpenAI",
+                  reviewed-by="editorial-team",
                   date=@1745286896
 
 5.2.  Field Keys
